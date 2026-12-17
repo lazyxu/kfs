@@ -37,7 +37,7 @@
     ]
   },
   "dependencies": {
-    "@capacitor/android": "^7.4.2",
+    "@capacitor/android": "^7.6.9",
     "@capacitor/core": "^7.4.2",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
